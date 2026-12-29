@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Pradeep Rajpurohit – Web Developer | Shopify | Next.js | Laravel | React.js  
 
 ## 🚀 About Me  
-- I’m a **Full-Stack Web Developer** with 3+ years of experience.  
+- I’m a **Full-Stack Web Developer** with 5+ years of experience.  
 - Skilled in **Next.js, React.js, Laravel, Django, PHP, JavaScript, MySQL, PostgreSQL, Firebase, and MongoDB**.  
 - Currently working as a **Team Lead** in a digital marketing company.  
 - Experienced in **Shopify, WordPress, Webflow, and Wix development**.  
